@@ -1,0 +1,95 @@
+# .gitignore
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Flask
+instance/
+.webassets-cache
+*.db
+*.sqlite
+
+# ML Models
+*.pkl
+*.joblib
+*.h5
+*.pth
+
+# Frontend
+frontend/node_modules/
+frontend/.DS_Store
+frontend/build/
+frontend/dist/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Temporary
+*.tmp
+*.temp
+*.cache
+.pytest_cache/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Config files with secrets
+config.production.py
+secrets.json
+
+# OS temp
+$RECYCLE.BIN/
+Thumbs.db
+
+# IDE temporary
+*.sublime-workspace
+.project
+.pydevproject
+
+# Coverage
+htmlcov/
+.coverage
+.coverage.*
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Testing
+.pytest_cache/
+.tox/
+
+# Misc
+*.bak
+*.swp
+*.swo
+*~

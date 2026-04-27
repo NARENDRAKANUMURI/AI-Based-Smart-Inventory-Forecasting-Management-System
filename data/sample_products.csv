@@ -1,0 +1,16 @@
+sku,name,description,current_stock,min_stock,max_stock,reorder_point,unit_cost,selling_price,category,is_active
+SKU001,Laptop Charger,Universal 65W USB-C Charger,45,10,100,20,8.50,19.99,Electronics,True
+SKU002,Wireless Mouse,Bluetooth Ergonomic Mouse,120,15,150,30,2.50,12.99,Accessories,True
+SKU003,USB-C Cable,3-Meter USB-C 3.0 Cable,200,20,300,50,0.50,4.99,Cables,True
+SKU004,HDMI Cable,2-Meter 4K HDMI Cable,180,15,250,40,0.75,5.99,Cables,True
+SKU005,Monitor Stand,Adjustable Dual Monitor Stand,12,5,30,10,25.00,49.99,Office,True
+SKU006,Webcam HD,1080P USB Webcam with Mic,35,8,60,15,15.00,34.99,Accessories,True
+SKU007,Keyboard,Mechanical RGB Keyboard,55,10,80,20,18.00,49.99,Accessories,True
+SKU008,USB Hub,7-Port USB 3.0 Hub,78,12,120,25,8.00,19.99,Accessories,True
+SKU009,Phone Stand,Adjustable Phone Stand,250,30,400,80,1.20,5.99,Accessories,True
+SKU010,SSD 1TB,1TB Portable SSD NVMe,28,5,50,12,35.00,79.99,Storage,True
+SKU011,RAM 16GB,16GB DDR4 RAM Memory,18,3,40,8,30.00,69.99,Components,True
+SKU012,Desk Lamp,LED Desk Lamp with USB,40,10,70,20,12.00,24.99,Office,True
+SKU013,Cable Organizer,5-Pack Cable Organizer,150,20,250,50,0.50,2.99,Accessories,True
+SKU014,Mouse Pad,Extended Gaming Mouse Pad,95,15,150,40,3.00,9.99,Accessories,True
+SKU015,Laptop Stand,Adjustable Aluminum Laptop Stand,22,5,40,12,20.00,44.99,Office,True
